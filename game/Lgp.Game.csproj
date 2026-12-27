@@ -17,6 +17,9 @@
     liste, ele regenera este arquivo do zero e apaga o ProjectReference abaixo. Ver
     docs/recon/S1-05-recon.md §2.1.
   -->
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../src/Lgp.Core/Lgp.Core.csproj" />
   </ItemGroup>

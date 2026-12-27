@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Shell/App.cs" id="1_cv7qg"]
+
+[node name="App" type="Node" unique_id=213396880]
+script = ExtResource("1_cv7qg")

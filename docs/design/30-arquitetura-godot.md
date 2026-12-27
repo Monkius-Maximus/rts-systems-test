@@ -216,9 +216,9 @@ Quatro restrições, todas testáveis, todas em vigor desde o WS-0:
 | # | Item                                                                  | Status   |
 |---|-----------------------------------------------------------------------|----------|
 | 1 | Formato de save                                                       | ✅ **TRAVADO — JSON legível, e "save exportável/inspecionável" é REQUISITO DE ARQUITETURA, não feature.** Ver §10.1. |
-| 2 | Movimento no mapa: grid tile-a-tile vs. contínuo                      | 🔴 Pendente e crítico — compartilhado com doc 20 §9 #3. Pesquisar `NavigationServer2D` vs. `AStarGrid2D` em 4.7 **depois** da decisão de design, não antes. |
-| 3 | Ferramenta de importação FMG roda no editor ou como script externo    | Pendente — WS-2 |
-| 4 | Estrutura de nodes da §4 sobrevive ao primeiro protótipo               | A validar |
+| 2 | Movimento no mapa | ✅ Entre províncias vizinhas, no núcleo (`Pathfinder`). Nem `NavigationServer2D` nem `AStarGrid2D`: o grafo de vizinhança já vem do Azgaar. Ver doc 20 §9 #3. |
+| 3 | Ferramenta de importação FMG | ✅ Externa: `tools/Lgp.MapImport`, linha de comando em C#. Lê o export JSON "Pack Cells" e grava `map.json`. |
+| 4 | Estrutura de nodes da §4 sobrevive ao primeiro protótipo | ✅ Em parte. Com movimento por província não há grade, então o mapa é desenhado com `Polygon2D` (`MapView`), não com `TileMapLayer`, e Better Terrain não foi necessário. A ponte `Simulation` virou `MatchRoot`. |
 | 5 | Estratégia de teste headless da camada de simulação                   | ✅ **TRAVADA** — xUnit + `dotnet test` sobre `Lgp.Core`, sem engine, editor ou binário do Godot em CI. Implementada no WS-0 passo 2. `gdUnit4Net` fica fora: segundo framework sem caso de uso. |
 | 6 | Bibliotecas C++ do LGE (delaunator-cpp, FastNoiseLite): há análogo?   | ✅ **Resolvido — não há port a fazer.** Godot 4 traz `FastNoiseLite` nativo e `Geometry2D` tem triangulação de Delaunay. ⚠️ `FastNoiseLite` herda de `Resource`, portanto é tipo do Godot: geração de ruído vive na apresentação/ferramenta, não no núcleo (§9). Voronoi a partir do Delaunay segue não verificado — ver `baseline-fontes-de-verdade.md`. |
 

@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Smoke/MatchSmoke.cs" id="1_16thf"]
+
+[node name="MatchSmoke" type="Node" unique_id=779367597]
+script = ExtResource("1_16thf")

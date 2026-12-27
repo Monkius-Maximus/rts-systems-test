@@ -34,4 +34,14 @@
     <NoWarn>$(NoWarn);CS8524</NoWarn>
   </PropertyGroup>
 
+  <!-- Os testes montam estados que nenhuma ordem produz; a apresentação não tem esse acesso. -->
+  <ItemGroup>
+    <InternalsVisibleTo Include="Lgp.Core.Tests" />
+  </ItemGroup>
+
+  <!-- Conteúdo do jogo: viaja dentro do assembly. Ver Content/GameContent.cs. -->
+  <ItemGroup>
+    <EmbeddedResource Include="Data/*.json" LogicalName="Lgp.Core.Data.%(Filename)%(Extension)" />
+  </ItemGroup>
+
 </Project>

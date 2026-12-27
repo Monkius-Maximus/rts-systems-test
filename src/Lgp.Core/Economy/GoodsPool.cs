@@ -1,3 +1,5 @@
+using System.Text.Json.Serialization;
+
 namespace Lgp.Core.Economy;
 
 /// <summary>
@@ -38,6 +40,7 @@ namespace Lgp.Core.Economy;
 /// <em>localizar</em> um bucket e nunca é iterado — a ordem dele não alcança nenhum cálculo.
 /// </para>
 /// </remarks>
+[JsonConverter(typeof(GoodsPoolJsonConverter))]
 public sealed class GoodsPool
 {
     private static readonly IReadOnlyDictionary<StockKey, int> IndexByKey = StockKey.All
