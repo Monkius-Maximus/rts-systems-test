@@ -13,6 +13,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lgp.Core.Tests", "tests\Lgp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lgp.Game", "game\Lgp.Game.csproj", "{64998DFA-DAC9-4559-9233-67C23B041EFC}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{16354404-7C6A-4070-A78A-379B4FA07A5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lgp.MapImport", "tools\Lgp.MapImport\Lgp.MapImport.csproj", "{022C0EE1-21BE-45BD-B010-A1797AF35DBE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -34,9 +38,14 @@ Global
 		{64998DFA-DAC9-4559-9233-67C23B041EFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{64998DFA-DAC9-4559-9233-67C23B041EFC}.Release|Any CPU.ActiveCfg = Debug|Any CPU
 		{64998DFA-DAC9-4559-9233-67C23B041EFC}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{022C0EE1-21BE-45BD-B010-A1797AF35DBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{022C0EE1-21BE-45BD-B010-A1797AF35DBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{022C0EE1-21BE-45BD-B010-A1797AF35DBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{022C0EE1-21BE-45BD-B010-A1797AF35DBE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{7F8E992C-5037-4656-8ED1-47B0BAE218A3} = {A8509E95-9B33-48E0-8658-2406DC4759F3}
 		{92ACAB18-C912-49F3-9C98-3C4AF26395B8} = {A48C077C-74C7-42E5-8874-DC8190B88B48}
+		{022C0EE1-21BE-45BD-B010-A1797AF35DBE} = {16354404-7C6A-4070-A78A-379B4FA07A5A}
 	EndGlobalSection
 EndGlobal

@@ -1,0 +1,370 @@
+{
+  "homes": [
+    {
+      "faction": "Albion",
+      "capital": 8,
+      "provinces": [
+        7,
+        8,
+        14,
+        19
+      ]
+    },
+    {
+      "faction": "Galia",
+      "capital": 36,
+      "provinces": [
+        30,
+        33,
+        35,
+        36
+      ]
+    },
+    {
+      "faction": "Norden",
+      "capital": 1,
+      "provinces": [
+        1,
+        5,
+        6,
+        9
+      ]
+    }
+  ],
+  "provinces": [
+    {
+      "id": 1,
+      "deposits": [
+        "Timber",
+        "IronOre"
+      ],
+      "slots": 3,
+      "population": 10,
+      "buildings": [
+        "SteelBloomery",
+        "ArmamentsWorkshop"
+      ]
+    },
+    {
+      "id": 2,
+      "deposits": [
+        "Saltpeter"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 3,
+      "deposits": [
+        "Copper"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 4,
+      "deposits": [
+        "Saltpeter"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 5,
+      "deposits": [
+        "IronOre"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 6,
+      "deposits": [],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 7,
+      "deposits": [
+        "Copper"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 8,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 3,
+      "population": 10,
+      "buildings": [
+        "SteelPuddling",
+        "ArmamentsWorkshop"
+      ]
+    },
+    {
+      "id": 9,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 10,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 11,
+      "deposits": [
+        "IronOre",
+        "Coal"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 12,
+      "deposits": [],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 13,
+      "deposits": [
+        "Coal"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 14,
+      "deposits": [
+        "Coal"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 15,
+      "deposits": [
+        "Coal"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 16,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 17,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 18,
+      "deposits": [
+        "IronOre"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 19,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 20,
+      "deposits": [
+        "IronOre"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 21,
+      "deposits": [
+        "Coal"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 22,
+      "deposits": [
+        "Coal"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 23,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 24,
+      "deposits": [
+        "Coal"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 25,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 26,
+      "deposits": [
+        "IronOre",
+        "Coal"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 27,
+      "deposits": [
+        "IronOre"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 28,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 29,
+      "deposits": [
+        "Copper"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 30,
+      "deposits": [
+        "IronOre"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": [
+        "SteelBloomery"
+      ]
+    },
+    {
+      "id": 31,
+      "deposits": [
+        "Copper"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 32,
+      "deposits": [
+        "Saltpeter"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 33,
+      "deposits": [
+        "Saltpeter"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 34,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 1,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 35,
+      "deposits": [
+        "Timber"
+      ],
+      "slots": 2,
+      "population": 4,
+      "buildings": []
+    },
+    {
+      "id": 36,
+      "deposits": [
+        "Saltpeter"
+      ],
+      "slots": 3,
+      "population": 10,
+      "buildings": [
+        "GunpowderMill",
+        "ArtilleryFoundry"
+      ]
+    }
+  ]
+}

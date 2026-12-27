@@ -1,0 +1,240 @@
+[
+  {
+    "id": "Albion",
+    "name": "Albion",
+    "summary": "Potência industrial: aço avançado e muitos Especialistas, mas pouca matéria-prima. Expanda cedo.",
+    "color": "#2F5FA8",
+    "ladders": [
+      {
+        "good": "Steel",
+        "startingTier": "Tier2",
+        "costPercent": 70
+      },
+      {
+        "good": "Gunpowder",
+        "startingTier": "Tier1",
+        "costPercent": 100
+      }
+    ],
+    "extraction": [
+      {
+        "good": "IronOre",
+        "percent": 70
+      },
+      {
+        "good": "Coal",
+        "percent": 70
+      },
+      {
+        "good": "Timber",
+        "percent": 100
+      },
+      {
+        "good": "Saltpeter",
+        "percent": 100
+      },
+      {
+        "good": "Copper",
+        "percent": 100
+      }
+    ],
+    "workforce": {
+      "workers": 12,
+      "specialists": 7,
+      "soldiers": 3
+    },
+    "soldierTrainingPercent": 130,
+    "maxUnits": 10,
+    "startingGoods": [
+      {
+        "good": "IronOre",
+        "tier": null,
+        "amount": 40
+      },
+      {
+        "good": "Coal",
+        "tier": null,
+        "amount": 40
+      },
+      {
+        "good": "Timber",
+        "tier": null,
+        "amount": 60
+      },
+      {
+        "good": "Steel",
+        "tier": "Tier2",
+        "amount": 20
+      }
+    ],
+    "startingUnits": [
+      {
+        "type": "Shock",
+        "tier": "Tier2",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "Galia",
+    "name": "Galia",
+    "summary": "Estado da pólvora: a melhor artilharia e salitre em casa. Forte no jogo longo.",
+    "color": "#D9B23C",
+    "ladders": [
+      {
+        "good": "Steel",
+        "startingTier": "Tier1",
+        "costPercent": 100
+      },
+      {
+        "good": "Gunpowder",
+        "startingTier": "Tier2",
+        "costPercent": 70
+      }
+    ],
+    "extraction": [
+      {
+        "good": "IronOre",
+        "percent": 100
+      },
+      {
+        "good": "Coal",
+        "percent": 100
+      },
+      {
+        "good": "Timber",
+        "percent": 100
+      },
+      {
+        "good": "Saltpeter",
+        "percent": 130
+      },
+      {
+        "good": "Copper",
+        "percent": 100
+      }
+    ],
+    "workforce": {
+      "workers": 13,
+      "specialists": 5,
+      "soldiers": 4
+    },
+    "soldierTrainingPercent": 100,
+    "maxUnits": 12,
+    "startingGoods": [
+      {
+        "good": "IronOre",
+        "tier": null,
+        "amount": 40
+      },
+      {
+        "good": "Coal",
+        "tier": null,
+        "amount": 40
+      },
+      {
+        "good": "Timber",
+        "tier": null,
+        "amount": 60
+      },
+      {
+        "good": "Saltpeter",
+        "tier": null,
+        "amount": 20
+      },
+      {
+        "good": "Steel",
+        "tier": "Tier1",
+        "amount": 20
+      }
+    ],
+    "startingUnits": [
+      {
+        "type": "Shock",
+        "tier": "Tier1",
+        "count": 1
+      },
+      {
+        "type": "Artillery",
+        "tier": "Tier2",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "Norden",
+    "name": "Norden",
+    "summary": "Fronteira marcial: metalurgia primitiva, muito recurso e exércitos grandes. Pressione cedo.",
+    "color": "#8E2F3A",
+    "ladders": [
+      {
+        "good": "Steel",
+        "startingTier": "Tier1",
+        "costPercent": 100
+      },
+      {
+        "good": "Gunpowder",
+        "startingTier": "Tier1",
+        "costPercent": 100
+      }
+    ],
+    "extraction": [
+      {
+        "good": "IronOre",
+        "percent": 130
+      },
+      {
+        "good": "Coal",
+        "percent": 130
+      },
+      {
+        "good": "Timber",
+        "percent": 130
+      },
+      {
+        "good": "Saltpeter",
+        "percent": 70
+      },
+      {
+        "good": "Copper",
+        "percent": 100
+      }
+    ],
+    "workforce": {
+      "workers": 14,
+      "specialists": 2,
+      "soldiers": 6
+    },
+    "soldierTrainingPercent": 70,
+    "maxUnits": 16,
+    "startingGoods": [
+      {
+        "good": "IronOre",
+        "tier": null,
+        "amount": 40
+      },
+      {
+        "good": "Coal",
+        "tier": null,
+        "amount": 40
+      },
+      {
+        "good": "Timber",
+        "tier": null,
+        "amount": 60
+      },
+      {
+        "good": "Steel",
+        "tier": "Tier1",
+        "amount": 20
+      }
+    ],
+    "startingUnits": [
+      {
+        "type": "Shock",
+        "tier": "Tier1",
+        "count": 4
+      }
+    ]
+  }
+]

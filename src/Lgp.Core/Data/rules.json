@@ -1,0 +1,434 @@
+{
+  "extraction": {
+    "crew": 2,
+    "milliPerDay": 1000
+  },
+  "methods": [
+    {
+      "id": "SteelBloomery",
+      "output": "Steel",
+      "tier": "Tier1",
+      "outputAmount": 2,
+      "batchDays": 4,
+      "inputs": [
+        {
+          "good": "IronOre",
+          "amount": 4
+        },
+        {
+          "good": "Coal",
+          "amount": 4
+        }
+      ],
+      "workers": 3,
+      "specialists": 0,
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 20
+          }
+        ],
+        "days": 15
+      }
+    },
+    {
+      "id": "SteelPuddling",
+      "output": "Steel",
+      "tier": "Tier2",
+      "outputAmount": 3,
+      "batchDays": 4,
+      "inputs": [
+        {
+          "good": "IronOre",
+          "amount": 4
+        },
+        {
+          "good": "Coal",
+          "amount": 4
+        }
+      ],
+      "workers": 2,
+      "specialists": 1,
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 30
+          },
+          {
+            "good": "Steel",
+            "amount": 10
+          }
+        ],
+        "days": 25
+      }
+    },
+    {
+      "id": "SteelBessemer",
+      "output": "Steel",
+      "tier": "Tier3",
+      "outputAmount": 5,
+      "batchDays": 4,
+      "inputs": [
+        {
+          "good": "IronOre",
+          "amount": 4
+        },
+        {
+          "good": "Coal",
+          "amount": 4
+        }
+      ],
+      "workers": 0,
+      "specialists": 3,
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 40
+          },
+          {
+            "good": "Steel",
+            "amount": 25
+          }
+        ],
+        "days": 40
+      }
+    },
+    {
+      "id": "GunpowderArtisanal",
+      "output": "Gunpowder",
+      "tier": "Tier1",
+      "outputAmount": 2,
+      "batchDays": 4,
+      "inputs": [
+        {
+          "good": "Saltpeter",
+          "amount": 3
+        },
+        {
+          "good": "Coal",
+          "amount": 1
+        }
+      ],
+      "workers": 3,
+      "specialists": 0,
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 20
+          }
+        ],
+        "days": 15
+      }
+    },
+    {
+      "id": "GunpowderMill",
+      "output": "Gunpowder",
+      "tier": "Tier2",
+      "outputAmount": 3,
+      "batchDays": 4,
+      "inputs": [
+        {
+          "good": "Saltpeter",
+          "amount": 3
+        },
+        {
+          "good": "Coal",
+          "amount": 1
+        }
+      ],
+      "workers": 2,
+      "specialists": 1,
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 30
+          },
+          {
+            "good": "Steel",
+            "amount": 10
+          }
+        ],
+        "days": 25
+      }
+    },
+    {
+      "id": "GunpowderIndustrial",
+      "output": "Gunpowder",
+      "tier": "Tier3",
+      "outputAmount": 5,
+      "batchDays": 4,
+      "inputs": [
+        {
+          "good": "Saltpeter",
+          "amount": 3
+        },
+        {
+          "good": "Coal",
+          "amount": 1
+        }
+      ],
+      "workers": 0,
+      "specialists": 3,
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 40
+          },
+          {
+            "good": "Steel",
+            "amount": 25
+          }
+        ],
+        "days": 40
+      }
+    },
+    {
+      "id": "ArmamentsWorkshop",
+      "output": "Armaments",
+      "tier": null,
+      "outputAmount": 4,
+      "batchDays": 4,
+      "inputs": [
+        {
+          "good": "Steel",
+          "amount": 4
+        }
+      ],
+      "workers": 0,
+      "specialists": 2,
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 25
+          },
+          {
+            "good": "Steel",
+            "amount": 5
+          }
+        ],
+        "days": 20
+      }
+    },
+    {
+      "id": "FirearmsFactory",
+      "output": "Firearms",
+      "tier": null,
+      "outputAmount": 4,
+      "batchDays": 4,
+      "inputs": [
+        {
+          "good": "Steel",
+          "amount": 2
+        },
+        {
+          "good": "Gunpowder",
+          "amount": 2
+        },
+        {
+          "good": "Copper",
+          "amount": 2
+        }
+      ],
+      "workers": 0,
+      "specialists": 2,
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 25
+          },
+          {
+            "good": "Steel",
+            "amount": 5
+          }
+        ],
+        "days": 20
+      }
+    },
+    {
+      "id": "ArtilleryFoundry",
+      "output": "Artillery",
+      "tier": null,
+      "outputAmount": 4,
+      "batchDays": 4,
+      "inputs": [
+        {
+          "good": "Steel",
+          "amount": 3
+        },
+        {
+          "good": "Gunpowder",
+          "amount": 3
+        }
+      ],
+      "workers": 0,
+      "specialists": 2,
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 25
+          },
+          {
+            "good": "Steel",
+            "amount": 5
+          }
+        ],
+        "days": 20
+      }
+    }
+  ],
+  "ladderSteps": [
+    {
+      "good": "Steel",
+      "tier": "Tier2",
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 40
+          },
+          {
+            "good": "Steel",
+            "amount": 30
+          }
+        ],
+        "days": 90
+      }
+    },
+    {
+      "good": "Steel",
+      "tier": "Tier3",
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 80
+          },
+          {
+            "good": "Steel",
+            "amount": 80
+          }
+        ],
+        "days": 150
+      }
+    },
+    {
+      "good": "Gunpowder",
+      "tier": "Tier2",
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 40
+          },
+          {
+            "good": "Steel",
+            "amount": 30
+          }
+        ],
+        "days": 90
+      }
+    },
+    {
+      "good": "Gunpowder",
+      "tier": "Tier3",
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 80
+          },
+          {
+            "good": "Steel",
+            "amount": 80
+          }
+        ],
+        "days": 150
+      }
+    }
+  ],
+  "conversions": [
+    {
+      "to": "Worker",
+      "cost": {
+        "goods": [],
+        "days": 5
+      }
+    },
+    {
+      "to": "Specialist",
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 5
+          },
+          {
+            "good": "Steel",
+            "amount": 2
+          }
+        ],
+        "days": 20
+      }
+    },
+    {
+      "to": "Soldier",
+      "cost": {
+        "goods": [
+          {
+            "good": "Timber",
+            "amount": 3
+          }
+        ],
+        "days": 10
+      }
+    }
+  ],
+  "units": [
+    {
+      "type": "Shock",
+      "good": "Armaments",
+      "goodAmount": 10,
+      "soldiers": 1,
+      "militaryTier": 2,
+      "trainingDays": 10
+    },
+    {
+      "type": "LineInfantry",
+      "good": "Firearms",
+      "goodAmount": 10,
+      "soldiers": 1,
+      "militaryTier": 3,
+      "trainingDays": 12
+    },
+    {
+      "type": "Artillery",
+      "good": "Artillery",
+      "goodAmount": 10,
+      "soldiers": 1,
+      "militaryTier": 4,
+      "trainingDays": 15
+    }
+  ],
+  "population": {
+    "growthDays": 8
+  },
+  "warfare": {
+    "marchPerDay": 20,
+    "captureDays": 12,
+    "damagePerEffectiveness": 20,
+    "recoveryPerDay": 20
+  },
+  "victory": {
+    "provincePercent": 60,
+    "holdDays": 30
+  }
+}
