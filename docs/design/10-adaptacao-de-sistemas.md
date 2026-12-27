@@ -280,6 +280,7 @@ abstrato:
 | 5 | Capital político: gerado por quê? (território? população? edifícios?) | Pendente — bloqueia o Landsraad (WS-5), não o WS-1 |
 | 6 | Quais resoluções existem no Landsraad do protótipo                    | Pendente — WS-5 |
 | 7 | Camada de moeda/upkeep separada dos 10 bens                           | Pendente — **não** entra no protótipo até que algo do loop jogável a exija |
-| 8 | Consumo de workforce (Trabalhador/Especialista consomem comida?)      | Pendente — pool fixo convertível é o comportamento assumido até decisão contrária |
-| 9 | Regra de herança do tier dos finais (ex.: o menor tier entre os insumos com tier?) | Pendente — **bloqueia o WS-1** (produção de finais). *Que* os finais carregam tier está travado em §4-A; *como* ele é calculado, não |
-| 10 | Identidade dos métodos de produção: degraus da pólvora; se cada final tem um PM ou vários; se um sítio de extração "roda um PM" | Pendente — **bloqueia o WS-1** (tabela de PMs). O aço está fechado (§3.4) |
+| 8 | Consumo de workforce (Trabalhador/Especialista consomem comida?)      | Pendente. **Provisório no código:** ninguém consome nada; cada província sustenta um número de pessoas (`scenario.json`), e enquanto houver vaga nasce um Trabalhador a cada 8 dias. Sem isso, as baixas de guerra nunca seriam repostas. |
+| 9 | Regra de herança do tier dos finais | ✅ Armamento segue o aço; artilharia segue a pólvora; armas de fogo seguem o menor dos dois. Um lote sai no melhor tier possível e gasta o pior insumo que o sustenta. Código: `TierInheritance`. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando. |
+| 10 | Identidade dos métodos de produção | ✅ Nove: aço (bloomery, pudlagem, Bessemer), pólvora (artesanal, moinho, industrial) e um por bem final. Extração não é método. Código: `ProductionMethodId`. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando. |
+| 11 | Com o que se paga subir o ladder, construir e converter workforce | ✅ Bens do pool, sobretudo madeira e aço, mais tempo. Sem moeda. O pagamento gasta o pior tier primeiro. Preços em `rules.json`. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando. |

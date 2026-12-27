@@ -15,12 +15,12 @@ internal static class AiGeneral
             // Pode ter sido incorporado por uma ordem anterior deste mesmo laço.
             if (context.State.FindArmy(armyId) is { IsMarching: false } army)
             {
-                Command(context, faction, army, freeLand);
+                Lead(context, faction, army, freeLand);
             }
         }
     }
 
-    private static void Command(MatchContext context, FactionState faction, ArmyState army, bool freeLand)
+    private static void Lead(MatchContext context, FactionState faction, ArmyState army, bool freeLand)
     {
         int hostile = context.HostilePower(faction.Id, army.ProvinceId);
         if (hostile > 0)

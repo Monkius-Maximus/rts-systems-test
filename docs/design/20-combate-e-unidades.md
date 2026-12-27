@@ -105,7 +105,7 @@ Esta é a razão de o combate não poder ser desacoplado da economia: o poder de
 *função* da cadeia de produção, não um número independente.
 
 > **O lado da produção está fechado** (tiers de PM nos bens, doc 10 §3.1). O **tier do conceito
-> militar** — a outra metade desta fórmula — **não está definido**. Ver §9 #8.
+> militar**, a outra metade desta fórmula, é um valor fixo de cada unidade. Ver §9 #8.
 
 ---
 
@@ -150,9 +150,9 @@ a unidades navais.
 |---|--------------------------------------------------------------------------|----------|
 | 1 | Naval entra no protótipo ou fica para depois                             | Adiado — candidato nº 2 de corte (`principios-de-producao.md` §7) |
 | 2 | Números de balanceamento (tamanho de blob por Logística, dano)           | Pendente — balanceamento, não design; só se resolve jogando |
-| 3 | **Modelo de movimento no mapa** (zona/tile tipo Northgard vs. região contínua tipo Spice Wars) | 🔴 **CRÍTICO E CRUZADO** (doc 30 §10 #2). As duas referências do §2 divergem exatamente aqui: o modelo de *blob* é o mesmo, a *granularidade de movimento* não. Bloqueia WS-4. |
-| 4 | Detecção/fog of war: exércitos inimigos sempre visíveis ou ocultos       | Pendente |
-| 5 | Recuo: livre, ou com penalidade/risco de rota                            | Pendente |
-| 6 | Reforço em campo vs. apenas em território próprio                        | Pendente |
-| 7 | **Entidade "Comandante" indefinida**                                     | 🔴 **BLOQUEIA WS-4.** A Logística do comandante governa o cap de exército (§3), mas o comandante nunca foi definido: de onde vem (unidade? herói? stat de facção?), o que é "Logística" e como escala, se cada exército tem um. |
-| 8 | **"Tier do conceito militar" / roster de unidades**                      | 🔴 **BLOQUEIA WS-4.** É a **outra metade do interlock** (§5). O lado da produção está fechado (tiers de PM nos bens); falta o arquétipo de unidade e seu tier — milícia vs. linha vs. guarda. Item mais load-bearing do design restante. |
+| 3 | **Modelo de movimento no mapa** | ✅ De província em província, pelo caminho mais rápido, com animação entre elas. Exércitos hostis em sentidos opostos na mesma estrada se encontram, não se atravessam. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando. |
+| 4 | Detecção/fog of war | ✅ Exércitos sempre visíveis na primeira partida jogável. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando. |
+| 5 | Recuo | ✅ Livre, sem penalidade. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando. |
+| 6 | Reforço | ✅ Só em território próprio: unidades nascem e se recuperam em província da facção. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando. |
+| 7 | **Entidade "Comandante"** | ✅ Por ora não é entidade: é um limite de unidades em campo por facção (`maxUnits` em `factions.json`). O limite vale para a facção, não por exército, porque exércitos empilhados na mesma província burlariam um limite individual. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando. |
+| 8 | **"Tier do conceito militar" / roster** | ✅ Uma unidade por bem final: choque (2), infantaria de linha (3) e artilharia (4). O número é o tier militar, fixo por unidade; toda a progressão vem da produção. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando. |

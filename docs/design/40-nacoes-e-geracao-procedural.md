@@ -132,8 +132,8 @@ antes que o vizinho industrialize; se sobreviver, a fartura de brutos a sustenta
 
 | Campo | Albion | Galia | Norden |
 |---|---|---|---|
-| Tier inicial **aço** | **T3** (Bessemer) | T2 (pudlagem) | **T1** (bloomery) |
-| Tier inicial **pólvora** | T2 | **T3** (industrial) | T1 |
+| Tier inicial **aço** | **T2** (pudlagem) | T1 (bloomery) | **T1** (bloomery) |
+| Tier inicial **pólvora** | T1 | **T2** (moinho) | T1 |
 | Desconto de subida | barato no aço | barato na pólvora | nenhum |
 | Workforce | Especialista-pesado | equilibrado | Soldado-pesado |
 | Conversão → soldado | lenta | normal | rápida/barata |
@@ -142,6 +142,10 @@ antes que o vizinho industrialize; se sobreviver, a fartura de brutos a sustenta
 | Capital político | médio | alto (Landsraad) | baixo |
 | Identidade de combate | qualidade (alto tier) | artilharia / pólvora | quantidade (números baratos) |
 | Plano de jogo | sobreviver, industrializar, expandir por brutos | longo prazo: artilharia + política | rush/pressão cedo no número |
+
+> **Tiers iniciais corrigidos.** Antes, Albion começava em T3/T2 e Galia em T2/T3, o que violava a regra do
+> §3 (ao menos um ladder em T1) e deixava o desconto de subida sem uso. Aprovada por Diogo em 2026-12-27, sujeita a ajuste com o jogo rodando.
+> Os valores vivem em `src/Lgp.Core/Data/factions.json`.
 
 Fraqueza técnica de Norden = start baixo **+** poucos especialistas (não um terceiro castigo de
 subida cara), compensada por brutos + cap de exército + reforço barato. Albion e Galia cada um

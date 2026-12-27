@@ -154,7 +154,8 @@ Fonte: [Store Graphical Assets](https://partner.steamgames.com/doc/store/assets/
 
 ## 5. Áudio
 
-A sessão do shell cria os buses `Master`, `Music` e `SFX` sem nenhum som. Quando houver áudio:
+Os buses `Master`, `Music` e `SFX` existem. Os efeitos em `game/assets/audio/sfx/` são provisórios,
+sintetizados por código; trocar é sobrescrever o arquivo com o mesmo nome. Ainda não há música. Quando houver áudio:
 `game/assets/audio/music/music_<nome>.ogg` e `game/assets/audio/sfx/sfx_<nome>.wav` (música longa
 em Ogg Vorbis, efeito curto em WAV). Lista de sons só depois que existir partida jogável.
 
@@ -164,8 +165,8 @@ em Ogg Vorbis, efeito curto em WAV). Lista de sons só depois que existir partid
 
 | Asset | Bloqueado por | Por que esperar |
 |---|---|---|
-| Sprites / tokens de exército e unidades | Roster e "tier do conceito militar" (doc 20 §9 #8) | Não se sabe quais unidades existem. |
-| Tiles de terreno e de província | Modelo de movimento (doc 20 §9 #3) e import do mapa (WS-2) | O tamanho e o formato do tile dependem de zona/tile vs. região contínua. |
+| Sprites / tokens de exército e unidades | Validar o roster jogando | As três unidades já existem (choque, linha, artilharia; doc 20 §9 #8), mas podem mudar depois das primeiras partidas. |
+| Textura de terreno | Direção de arte | Não há tiles: as províncias são polígonos (doc 30 §10 #4). Se houver arte de terreno, será textura repetida, uma por `TerrainType`. |
 | Edifícios de pólvora | Degraus da pólvora a detalhar (doc 10 §3.4) | Os três métodos de produção ainda não têm nome. |
 | Edifícios de aço (bloomery, pudlagem, Bessemer) | Só a forma de exibição no mapa | O conteúdo está travado, mas o tamanho depende dos tiles. Pode fazer esboço; não feche o tamanho. |
 | Skin de UI (botões, painéis, 9-slice) | Nada de design — é polish | Fase E. O tema padrão do Godot serve até a fatia vertical jogável existir (`principios-de-producao.md` §1). |

@@ -54,17 +54,25 @@ rodarem a mesma engine sem cheating (WS-7). Quatro regras no núcleo:
 dotnet test     # suíte completa, sem Godot instalado
 dotnet build
 
-# smoke do fio de ligação (exige o Godot 4.7.2 .NET)
+# jogo e smoke (exigem o Godot 4.7.2 .NET)
 dotnet build game/Lgp.Game.csproj
 godot --headless --path game --import
-godot --headless --path game      # imprime "SMOKE Steel Tier3 = 42"; sai com 1 se divergir
+godot --headless --path game res://Smoke/MatchSmoke.tscn   # imprime "SMOKE match 200 days = ok"
+godot --path game                 # joga
+
+# refazer o mapa a partir do export do Azgaar
+dotnet run --project tools/Lgp.MapImport -- tools/Lgp.MapImport/source/azgaar-1789.json 36 src/Lgp.Core/Data/map.json
 ```
 
 ## Onde está o quê
 
-- `src/Lgp.Core/` — simulação, C# puro.
+- `src/Lgp.Core/` — simulação, C# puro. `Data/*.json` tem o conteúdo e os números de balanceamento;
+  `State/` é o que o save grava; `Commands/` é a única forma de agir de fora do tick, para jogador e
+  IA; `Simulation/MatchSimulation` é o tick, um dia por chamada.
 - `tests/Lgp.Core.Tests/` — suíte headless.
-- `game/` — projeto Godot 4.7.2 (apresentação). Referencia o núcleo; nunca o contrário.
+- `game/` — projeto Godot 4.7.2 (apresentação). Referencia o núcleo; nunca o contrário. `Shell/` tem
+  menu, configurações e save em disco; `Match/`, a partida; `Texts.cs`, os nomes em português.
+- `tools/Lgp.MapImport/` — export do Azgaar para `map.json`.
 - `docs/design/` — **vault de design: a fonte de verdade.** Comece pelo `README.md` de lá, que
   diz a ordem de leitura e o peso de cada arquivo. Canônicos: doc 00 (escopo), 10 (bens, ladder,
   economia), 20 (combate), 30 (arquitetura), 40 (facções e gerador).
@@ -81,8 +89,8 @@ Dado canônico (os 10 bens, os tiers, a topologia do pool) está no doc 10. **N�
 conteúdo dele** — se faltar algo, é pendência registrada na tabela de decisões em aberto do doc
 correspondente, não lacuna a preencher por conta.
 
-O que ainda **não** está decidido e bloqueia código: tier do conceito militar, roster de
-unidades, entidade Comandante e modelo de movimento (doc 20 §9 #3, #7, #8).
+O que ainda **não** está decidido: diplomacia e Landsraad (WS-5) e consumo de workforce (doc 10 §7 #8).
+Mudou o formato do estado? Suba `SaveFile.CurrentVersion`.
 
 ## Regras do projeto Godot
 

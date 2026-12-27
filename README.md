@@ -2,6 +2,23 @@
 
 4X em tempo real lento e pausável (Godot 4.7.2 / C#).
 
+## Jogar
+
+```bash
+dotnet build game/Lgp.Game.csproj
+```
+
+Depois abra a pasta `game/` no Godot 4.7.2 .NET e aperte F5. A partida começa pausada, com a ajuda aberta.
+
+- **Objetivo:** controlar 60% das províncias (22 de 36) por 30 dias seguidos.
+- **Mouse:** o botão esquerdo seleciona província ou exército, o direito manda o exército marchar, a roda dá
+  zoom, o do meio arrasta.
+- **Teclas:** espaço pausa, 1 a 3 mudam a velocidade, WASD ou setas movem o mapa, F5 salva, F1 ajuda, Esc menu.
+
+Para mexer no balanceamento, edite `src/Lgp.Core/Data/rules.json`, `factions.json` ou `scenario.json`.
+
+## Testar
+
 ```bash
 dotnet test
 ```
